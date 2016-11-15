@@ -1,5 +1,3 @@
-# References documentation of the Snapscreen JavaScript SDK
-
 ## SnapViewController
 A controller which manages state of the snap component.
 ### Functions
