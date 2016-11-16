@@ -1,1 +1,1 @@
-[References-documentation-of-the-Snapscreen-JavaScript-SDK](Reference)
+[Reference](References-documentation-of-the-Snapscreen-JavaScript-SDK)
