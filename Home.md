@@ -1,1 +1,1 @@
-[Reference](References-documentation-of-the-Snapscreen-JavaScript-SDK)
+[References documentation of the Snapscreen JavaScript SDK](References-documentation-of-the-Snapscreen-JavaScript-SDK)
