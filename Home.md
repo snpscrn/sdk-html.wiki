@@ -1,1 +1,1 @@
-Welcome to the sdk-html wiki!
+[References-documentation-of-the-Snapscreen-JavaScript-SDK](Reference)
