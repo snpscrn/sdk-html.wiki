@@ -62,6 +62,7 @@ options - a collection of initialization parameters that control the setup of th
  * onNoResults - a function which handles situation when the TV search found no results.
  * onError - a function which handles the situation when an error happened with the TV search. 
  The error details passed as first argument of the function.
+ * withoutTutorial - a flag when it set then quick tutorial will not be displayed for a user on the first launch.
  * navigator - an object which define a [behavior](#navigator) for how to show and to hide the snap component.
  If it is not set the default behavior will be used. It shows the component in a modal window which covers full view port.
 
@@ -96,6 +97,7 @@ options - a collection of initialization parameters that control the setup of th
  * onNoResults - a function which handles situation when no advertisement found.
  * onError - a function which handles the situation when an error happened with the advertisement search. 
  The error details passed as first argument of the function.
+ * withoutTutorial - a flag when it set then quick tutorial will not be displayed for a user on the first launch.
  * navigator - an object which define a [behavior](#navigator) for how to show and to hide the snap component.
  If it is not set the default behavior will be used. It shows the component in a modal window which covers full view port.
 
